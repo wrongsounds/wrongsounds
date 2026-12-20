@@ -12,7 +12,3 @@ Unofficial PS5 / PS4 Remote Play client for Samsung Tizen TVs, based on [chiaki-
 
 - [Project page](https://wrongsounds.pages.dev/chiaki/en/) · [en español](https://wrongsounds.pages.dev/chiaki/es/)
 - [Tell me if it works on your TV](https://github.com/wrongsounds/chiaki-for-samsung-tv/discussions/6)
-
-## Elsewhere
-
-[wrongsounds.pages.dev](https://wrongsounds.pages.dev)
